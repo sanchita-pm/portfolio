@@ -44,10 +44,10 @@ a { color: var(--accent); }
 
 /* Nav */
 .nav {
-  position: sticky; top: 0; z-index: 50; background: #bae6fd;
-  border-bottom: 1px solid #7dd3fc; transition: box-shadow .2s;
+  position: sticky; top: 0; z-index: 50; background: #e0e7ff;
+  border-bottom: 1px solid #c7d2fe; transition: box-shadow .2s;
 }
-.nav.is-scrolled { box-shadow: 0 4px 16px rgba(14, 116, 144, .15); }
+.nav.is-scrolled { box-shadow: 0 4px 16px rgba(67, 56, 202, .12); }
 .nav__inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
 .nav__brand { display: flex; align-items: center; gap: .6rem; font-family: var(--display); font-weight: 700; color: var(--ink); text-decoration: none; }
 .nav__mark {
@@ -55,11 +55,11 @@ a { color: var(--accent); }
   background: var(--accent); color: #fff; font-size: .8rem; letter-spacing: .04em;
 }
 .nav__links { display: flex; align-items: center; gap: 1.75rem; }
-.nav__links a:not(.btn) { color: #0c4a6e; text-decoration: none; font-weight: 500; font-size: .94rem; }
-.nav__links a:not(.btn):hover, .nav__links a.is-active { color: #082f49; }
+.nav__links a:not(.btn) { color: #3f3d8f; text-decoration: none; font-weight: 500; font-size: .94rem; }
+.nav__links a:not(.btn):hover, .nav__links a.is-active { color: var(--accent-ink); }
 .nav__links a.is-active { box-shadow: inset 0 -2px 0 var(--accent); }
 .nav__toggle { display: none; background: none; border: 0; padding: 8px; cursor: pointer; }
-.nav__toggle span { display: block; width: 22px; height: 2px; background: #0c4a6e; margin: 5px 0; }
+.nav__toggle span { display: block; width: 22px; height: 2px; background: var(--accent-ink); margin: 5px 0; }
 
 /* Hero */
 .hero {
@@ -183,7 +183,7 @@ mark { background: var(--accent-soft); color: var(--accent-ink); font-weight: 70
   .nav__toggle { display: block; }
   .nav__links {
     position: absolute; top: 68px; left: 0; right: 0; flex-direction: column; align-items: flex-start;
-    gap: 1rem; padding: 1.25rem 5% 1.5rem; background: #bae6fd; border-bottom: 1px solid #7dd3fc;
+    gap: 1rem; padding: 1.25rem 5% 1.5rem; background: #e0e7ff; border-bottom: 1px solid #c7d2fe;
     display: none;
   }
   .nav__links.is-open { display: flex; }
