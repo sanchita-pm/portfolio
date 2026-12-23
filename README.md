@@ -2,7 +2,7 @@
 
 This repository holds a static, single-page portfolio site that is hosted on GitHub Pages.
 
-**Live site:** https://sanchita-pm.github.io/sanchita-mohanty.github.io/
+**Live site:** https://sanchita-pm.github.io/portfolio/ (once the repo is renamed to `portfolio`)
 
 ## Structure
 
